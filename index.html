@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">SG<span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link"> Journey</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-nav">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#experience" class="mob-link">My Journey</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> Available for work
+      </div>
+      <h1 class="hero-title">
+        <span class="line reveal-line" style="--delay:0.1s">Hello, I'm</span>
+        <span class="line hero-name reveal-line" style="--delay:0.25s">Shreyash<span class="accent">.</span></span>
+      </h1>
+      <p class="hero-sub reveal" style="--delay:0.4s">
+        I'm a <span class="typed-text" id="typed"></span><span class="cursor-type">|</span>
+      </p>
+      <p class="hero-desc reveal" style="--delay:0.55s">
+  Passionate about transforming raw data into meaningful insights through
+  SQL, Excel, Power BI, and Python. I enjoy uncovering trends, building
+  dashboards, and helping businesses make data-driven decisions.
+</p>
+      <div class="hero-actions reveal" style="--delay:0.7s">
+        <a href="#projects" class="btn btn-primary">View My Work <i class="ri-arrow-right-line"></i></a>
+        <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+      </div>
+      <div class="hero-socials reveal" style="--delay:0.85s">
+        <a href="https://github.com/" target="_blank" class="social-icon" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+        <a href="https://www.linkedin.com/in/shreyash-ghule-205069301//" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+        <a href="https://twitter.com/" target="_blank" class="social-icon" aria-label="Twitter"><i class="ri-twitter-x-fill"></i></a>
+        <a href="mailto:shreyashbghule877@gmail.com" class="social-icon" aria-label="Email"><i class="ri-mail-fill"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual reveal" style="--delay:0.3s">
+  <div class="avatar-wrap">
+    <div class="avatar-ring"></div>
+    <div class="avatar-ring ring-2"></div>
+
+    <div class="avatar-img">
+    
+    </div>
+
+    <div class="avatar-badge">
+      <i class="ri-bar-chart-box-fill"></i>
+    </div>
+  </div>
+</div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-tag reveal">About Me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title reveal">Crafting Digital<br><span class="accent">Experiences</span></h2>
+          <p class="about-p reveal">
+  Hi! I'm <strong>Shreyash Ghule</strong>, a passionate
+  <strong>Data Analyst</strong> based in
+  <strong>Pune, India</strong>.
+
+  I enjoy transforming raw data into meaningful insights that help businesses make smarter decisions.
+</p>
+
+<p class="about-p reveal">
+  My expertise includes data cleaning, visualization, dashboard development, SQL querying, and business analytics using modern tools and technologies.
+</p>
+          <div class="about-stats reveal">
+
+  <div class="stat">
+    <span class="stat-num" data-target="5">0</span>
+    <span class="stat-label">Analytics Projects</span>
+  </div>
+
+  <div class="stat">
+    <span class="stat-num" data-target="6">0</span>
+    <span class="stat-label">Case Studies Solved</span>
+  </div>
+
+  <div class="stat">
+    <span class="stat-num" data-target="15">0</span>
+    <span class="stat-label">Dashboard Created</span>
+  </div>
+
+</div>
+          <a href="resume.pdf" target="_blank" class="btn btn-primary reveal">
+            Download CV <i class="ri-download-2-line"></i>
+          </a>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card">
+            <i class="ri-map-pin-line"></i>
+            <div>
+              <span class="card-label">Location</span>
+              <span class="card-value">Pune, India</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="ri-graduation-cap-line"></i>
+            <div>
+              <span class="card-label">Education</span>
+              <span class="card-value">B.Tech Computer Sciene and Engineering</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="ri-mail-line"></i>
+            <div>
+  <span class="card-label">Email</span>
+  <a href="mailto:shreyashbghule877@gmail.com" class="card-value">
+    shreyashbghule877@gmail.com
+  </a>
+</div>
+          </div>
+          <div class="info-card">
+            <i class="ri-briefcase-line"></i>
+            <div>
+              <span class="card-label">Status</span>
+              <span class="card-value available">Open to Work</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+<section class="section skills" id="skills">
+  <div class="container">
+    <div class="section-tag reveal">What I Know</div>
+    <h2 class="section-title reveal">My <span class="accent">Skills</span></h2>
+    <p class="section-sub reveal">
+      Technologies, tools, and analytical techniques I use to transform data into actionable insights
+    </p>
+
+    <div class="skills-grid">
+
+      <!-- Data Analysis -->
+      <div class="skill-category reveal">
+        <h3 class="cat-title">
+          <i class="ri-bar-chart-box-line"></i> Data Analysis
+        </h3>
+        <div class="skill-pills">
+          <span class="pill">Excel</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Python</span>
+          <span class="pill">Pandas</span>
+          <span class="pill">NumPy</span>
+          <span class="pill">Statistics</span>
+        </div>
+      </div>
+
+      <!-- Data Visualization -->
+      <div class="skill-category reveal">
+        <h3 class="cat-title">
+          <i class="ri-line-chart-line"></i> Data Visualization
+        </h3>
+        <div class="skill-pills">
+          <span class="pill">Power BI</span>
+          <span class="pill">Tableau</span>
+          <span class="pill">Matplotlib</span>
+          <span class="pill">Seaborn</span>
+          <span class="pill">Plotly</span>
+          <span class="pill">Dashboard Design</span>
+        </div>
+      </div>
+
+      <!-- Tools & Technologies -->
+      <div class="skill-category reveal">
+        <h3 class="cat-title">
+          <i class="ri-tools-line"></i> Tools & Technologies
+        </h3>
+        <div class="skill-pills">
+          <span class="pill">Jupyter Notebook</span>
+          <span class="pill">VS Code</span>
+          <span class="pill">Git & GitHub</span>
+          <span class="pill">Google Sheets</span>
+          <span class="pill">Power Query</span>
+          <span class="pill">Kaggle</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Progress Bars -->
+    <div class="progress-list reveal">
+      <div class="progress-item">
+        <div class="progress-top">
+          <span>Data Analysis</span>
+          <span>90%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="90"></div>
+        </div>
+      </div>
+
+      <div class="progress-item">
+        <div class="progress-top">
+          <span>SQL</span>
+          <span>85%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="85"></div>
+        </div>
+      </div>
+
+      <div class="progress-item">
+        <div class="progress-top">
+          <span>Power BI</span>
+          <span>88%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="88"></div>
+        </div>
+      </div>
+
+      <div class="progress-item">
+        <div class="progress-top">
+          <span>Python</span>
+          <span>80%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" data-width="80"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ========== PROJECTS ========== -->
+<section class="section projects" id="projects">
+  <div class="container">
+
+    <div class="section-tag reveal">Portfolio Projects</div>
+
+    <h2 class="section-title reveal">
+      Data Analytics <span class="accent">Projects</span>
+    </h2>
+
+    <p class="section-sub reveal">
+      Real-world datasets transformed into actionable business insights.
+    </p>
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card reveal featured">
+
+        <div class="project-img">
+          <div class="proj-placeholder" style="--c:#00E5FF">
+            <i class="ri-line-chart-line"></i>
+          </div>
+
+          <div class="project-links">
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-external-link-line"></i>
+            </a>
+
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-github-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-info">
+
+          <span class="proj-tag">Business Analytics</span>
+
+          <h3 class="proj-title">
+            Sales Performance Dashboard
+          </h3>
+
+          <p class="proj-desc">
+            Developed an interactive dashboard to analyze sales trends,
+            customer behavior, top-performing products, regional revenue,
+            and profit margins. Generated actionable insights that could
+            help businesses improve decision-making and boost revenue.
+          </p>
+
+          <div class="proj-stack">
+            <span>Power BI</span>
+            <span>SQL</span>
+            <span>Excel</span>
+            <span>DAX</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card reveal">
+
+        <div class="project-img">
+          <div class="proj-placeholder" style="--c:#7B61FF">
+            <i class="ri-database-2-line"></i>
+          </div>
+
+          <div class="project-links">
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-external-link-line"></i>
+            </a>
+
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-github-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-info">
+
+          <span class="proj-tag">SQL Analytics</span>
+
+          <h3 class="proj-title">
+            Customer Segmentation Analysis
+          </h3>
+
+          <p class="proj-desc">
+            Analyzed customer purchase behavior using SQL queries and
+            segmentation techniques to identify high-value customers,
+            improve retention strategies, and optimize marketing efforts.
+          </p>
+
+          <div class="proj-stack">
+            <span>SQL</span>
+            <span>MySQL</span>
+            <span>Excel</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card reveal">
+
+        <div class="project-img">
+          <div class="proj-placeholder" style="--c:#00C896">
+            <i class="ri-bar-chart-grouped-line"></i>
+          </div>
+
+          <div class="project-links">
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-external-link-line"></i>
+            </a>
+
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-github-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-info">
+
+          <span class="proj-tag">Data Visualization</span>
+
+          <h3 class="proj-title">
+            HR Analytics Dashboard
+          </h3>
+
+          <p class="proj-desc">
+            Built a comprehensive HR dashboard to track employee attrition,
+            workforce distribution, performance trends, and department-wise
+            metrics, helping organizations make data-driven HR decisions.
+          </p>
+
+          <div class="proj-stack">
+            <span>Power BI</span>
+            <span>Excel</span>
+            <span>DAX</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="project-card reveal">
+
+        <div class="project-img">
+          <div class="proj-placeholder" style="--c:#FFB74D">
+            <i class="ri-funds-box-line"></i>
+          </div>
+
+          <div class="project-links">
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-external-link-line"></i>
+            </a>
+
+            <a href="#" target="_blank" class="proj-link">
+              <i class="ri-github-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-info">
+
+          <span class="proj-tag">Financial Analytics</span>
+
+          <h3 class="proj-title">
+            Personal Finance Analytics System
+          </h3>
+
+          <p class="proj-desc">
+            Designed a finance analytics solution that tracks expenses,
+            budgets, savings trends, and financial KPIs through dynamic
+            visualizations and insightful reporting.
+          </p>
+
+          <div class="proj-stack">
+            <span>Python</span>
+            <span>Power BI</span>
+            <span>Excel</span>
+            <span>Pandas</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="projects-cta reveal">
+      <a href="https://github.com/yourusername"
+         target="_blank"
+         class="btn btn-ghost">
+        Explore More Projects
+        <i class="ri-github-fill"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ========== EXPERIENCE & EDUCATION ========== -->
+<section class="section experience" id="experience">
+  <div class="container">
+
+    <div class="section-tag reveal">My Journey</div>
+
+    <h2 class="section-title reveal">
+      Education & <span class="accent">Learning Path</span>
+    </h2>
+
+    <div class="timeline">
+
+      <!-- Current Education -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+
+        <div class="timeline-content">
+          <span class="timeline-date">2023 — Present</span>
+
+          <h3 class="timeline-title">
+            Bachelor of Technology (Computer Science & Engineering)
+          </h3>
+
+          <span class="timeline-org">
+            Punyashlok Ahilyadevi Holkar Solapur University
+          </span>
+
+          <p class="timeline-desc">
+            Pursuing a degree in Computer Science with coursework in
+            Programming, Database Management Systems, Data Structures,
+            Software Engineering, Cloud Computing, and Analytics.
+          </p>
+        </div>
+      </div>
+
+      <!-- Data Analytics Learning -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+
+        <div class="timeline-content">
+          <span class="timeline-date">2025 — Present</span>
+
+          <h3 class="timeline-title">
+            Data Analytics Learning Journey
+          </h3>
+
+          <span class="timeline-org">
+            Self-Learning & Project-Based Practice
+          </span>
+
+          <p class="timeline-desc">
+            Building expertise in Data Analytics through hands-on projects
+            involving SQL, Excel, Power BI, Python, Data Cleaning,
+            Dashboard Creation, and Business Intelligence.
+          </p>
+        </div>
+      </div>
+
+      <!-- SQL -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+
+        <div class="timeline-content">
+          <span class="timeline-date">2025</span>
+
+          <h3 class="timeline-title">
+            SQL & Database Analysis
+          </h3>
+
+          <span class="timeline-org">
+            Practical Query Writing & Data Exploration
+          </span>
+
+          <p class="timeline-desc">
+            Developed skills in writing SQL queries, joins, aggregations,
+            subqueries, filtering, and extracting business insights from
+            structured datasets.
+          </p>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+
+        <div class="timeline-content">
+          <span class="timeline-date">2025 — Present</span>
+
+          <h3 class="timeline-title">
+            Analytics Projects Development
+          </h3>
+
+          <span class="timeline-org">
+            Portfolio & Real-World Case Studies
+          </span>
+
+          <p class="timeline-desc">
+            Creating data-driven projects including Sales Analytics,
+            Customer Segmentation, HR Analytics Dashboards, and Finance
+            Analytics solutions to solve business problems using data.
+          </p>
+        </div>
+      </div>
+
+      <!-- Future Goal -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+
+        <div class="timeline-content">
+          <span class="timeline-date">Current Goal</span>
+
+          <h3 class="timeline-title">
+            Aspiring Data Analyst
+          </h3>
+
+          <span class="timeline-org">
+            Seeking Internship & Full-Time Opportunities
+          </span>
+
+          <p class="timeline-desc">
+            Focused on transforming raw data into actionable insights
+            through analytics, visualization, and business intelligence
+            tools while continuously improving technical and analytical
+            skills.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-tag reveal">Get In Touch</div>
+      <h2 class="section-title reveal">Let's <span class="accent">Work Together</span></h2>
+      <p class="section-sub reveal">Have a project in mind? I'd love to hear about it.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="ri-map-pin-fill"></i></div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-val">Pune, Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="ri-mail-fill"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-val">shreyashbghule877@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="ri-phone-fill"></i></div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <span class="contact-val">+91 7821023834</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+            <a href="https://www.linkedin.com/in/shreyash-ghule-205069301/" target="_blank" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="ri-twitter-x-fill"></i></a>
+            <a href="https://www.instagram.com/shreyash.___01?igsh=aTFyM2gxNm1qeXg1" target="_blank" aria-label="instagram"><i class="ri-instagram-fill"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="name" placeholder=" " required />
+              <label for="name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder=" " required />
+              <label for="email">Your Email</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder=" " required />
+            <label for="subject">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            Send Message <i class="ri-send-plane-fill"></i>
+          </button>
+          <div class="form-success" id="form-success">
+            <i class="ri-checkbox-circle-fill"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#" class="nav-logo footer-logo">SG<span class="dot">.</span></a>
+        <p class="footer-text">Designed & Built by <span class="accent"> SG </span></p>
+        <p class="footer-copy">© 2026 All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="back-top" aria-label="Back to top">
+    <i class="ri-arrow-up-s-line"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
